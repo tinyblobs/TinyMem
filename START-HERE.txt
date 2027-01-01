@@ -1,0 +1,81 @@
+TinyMem
+-------
+
+hi. blob leans out your RAM. That's the stuff your PC
+uses to think. He uses it as a hat.
+
+
+HOW IT WORKS
+
+  1. Open TinyMem.exe. Windows asks if you want to allow it. Click Yes.
+  2. Click Clean and watch the number go down. It's weirdly satisfying.
+  3. That's it, you can go now. He moves in next to the clock as a little
+     rainbow number. That's how full your RAM is, in percent. He cleans
+     every 10 minutes on his own. Can't see him? Click the little ^ arrow
+     down there.
+
+That's the whole manual ;-;
+
+
+GOOD TO KNOW
+
+  - Right-click him and press "Clean memory", and he does it right away, no
+    window. Clicking him with the mouse wheel does the same.
+  - The same menu has how often he cleans, "Start with Windows" and "Exit".
+  - He can also wait until your RAM is 70, 80 or 90% full.
+  - You can poke him. He likes it. Then he forgets, so poke him again :>
+
+
+WHAT DOES HE ACTUALLY DO
+
+Your apps hold on to way more RAM than they're using. He makes them all let
+go. What they really need comes right back, usually within a second. The
+rest waits on your SSD/HDD until somebody asks for it.
+
+So yes, the number goes up again after a while. Then he cleans it again.
+Neither of them has learned anything :P
+
+
+QUESTIONS YOU'LL PROBABLY ASK ME ANYWAY
+
+"Will this give me more fps?"
+  Honestly? Usually not. It helps when your RAM is really full. The rest of
+  the time it's just a nice small number. I like looking at it too.
+
+"Is this bad for my PC?"
+  Nothing gets lost. Right after a clean an app can be slow for a moment,
+  and every clean writes about 1 GB to your SSD. Bothers you? Let him clean
+  less often.
+
+"He says Mostly clean!"
+  Windows said no to a part of it. The rest worked.
+
+"Does he slow down my PC?"
+  Once a second he peeks at your RAM and fixes the number. I measured it:
+  all of that is about 0.4 seconds of work an hour. I was hoping for less ;-;
+
+"I already have a RAM cleaner!"
+  Then pick one. Two of them just clean up after each other.
+
+"Windows asks if I want to allow this!"
+  Yep. He cleans inside Windows itself, so he has to ask. Once he starts
+  with Windows, it stops asking.
+
+"Windows says it doesn't know this app!"
+  True, I'm not a big company :P If I sent him to you, click "More info"
+  and then "Run anyway". If you found him on some random site, don't.
+
+"I moved the folder and now he doesn't start with Windows!"
+  He's looking for his old house. Open him, right-click him, untick
+  "Start with Windows" and tick it again.
+
+"How do I get rid of him?"
+  Right-click him, untick "Start with Windows", click Exit and delete the
+  folder. He won't remember you. He doesn't remember anything, that was his
+  whole job. You monster ;(
+
+
+Made for Windows 10 and 11. I only tried 11, so if you're on 10...
+good luck :V
+
+-dani

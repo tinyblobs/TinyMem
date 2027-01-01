@@ -1,0 +1,21 @@
+cargo-features = ["panic-immediate-abort"]
+
+[package]
+name = "tinymem"
+version = "1.0.0" # also ends up in the exe's Properties
+description = "TinyMem"
+edition = "2021"
+build = "build.rs"
+
+[features]
+test = [] # see src/test.rs
+
+[profile.release]
+panic = "immediate-abort" # leaves out the crash messages, which nobody would see
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev]
+panic = "abort"
