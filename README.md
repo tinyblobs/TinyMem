@@ -4,11 +4,11 @@ hi. blob leans out your ram. that's the stuff your pc uses to think. he uses it 
 
 <img src=".github/screens.webp" width="720" alt="TinyMem, a tie-dye blob with a stick of ram on his head, three times: before a clean, in the middle of it, and happy when it's done">
 
-**[download TinyMem](https://github.com/tinyblobs/TinyMem/releases/latest/download/TinyMem.zip)** for windows 10 and 11. (i only tried 11.)
+**[download TinyMem](https://github.com/tinyblobs/TinyMem/releases/latest)** for windows 10 and 11. (i only tried 11.)
 
 ### how it works
 
-1. right-click the zip and pick "extract all". put the folder somewhere like documents.
+1. get TinyMem.zip from there, right-click it and pick "extract all". put the folder somewhere like documents.
 2. open TinyMem.exe. windows asks if you want to allow it. click yes.
 3. click clean and watch the number go down. it's weirdly satisfying.
 4. that's it, you can go now. he moves in next to the clock as a little rainbow number. that's how full your ram is, in percent. he cleans every 10 minutes on his own. can't see him? click the little ^ arrow down there.
