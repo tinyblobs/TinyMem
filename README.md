@@ -2,7 +2,7 @@
 
 hi. blob leans out your ram. that's the stuff your pc uses to think. he uses it as a hat.
 
-<img src=".github/screens.webp" width="720" alt="TinyMem, a tie-dye blob with a stick of ram on his head, three times: before a clean, in the middle of it, and happy when it's done">
+<img src=".github/screens.webp" width="720" alt="TinyMem, a blob of pure light with a stick of ram on his head, three times: before a clean, in the middle of it, and happy when it's done">
 
 **[download TinyMem](https://github.com/tinyblobs/TinyMem/releases/latest)** for windows 10 and 11. (i only tried 11.)
 
